@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Weather Lookup</string>
+    <string name="hint_city">Enter city</string>
+    <string name="btn_search">Search</string>
+    <string name="label_city">City</string>
+    <string name="label_temp">Temperature</string>
+    <string name="label_desc">Condition</string>
+    <string name="label_units">Units</string>
+    <string name="units_imperial">Fahrenheit</string>
+    <string name="units_metric">Celsius</string>
+    <string name="msg_enter_city">Please enter a city</string>
+    <string name="msg_sprint2_placeholder">API comes in Sprint 2</string>
+</resources>
